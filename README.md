@@ -68,3 +68,5 @@ in the subspace framework*, Nonlinear Dynamics, 2023. DOI: [10.1007/s11071-023-0
 [3] D. Anastasio, G. Raze, G. Kerschen, *Frequency-domain system identification of nonlinear structures using experimental continuation data*, Journal of Vibration and Control, 2025. DOI: [10.1177/10775463251405337](https://doi.org/10.1177/10775463251405337) 
 
 [4] D. Anastasio, G. Raze, S. Marchesiello, G. Kerschen, *Identification of primary and secondary resonances: experimental continuation and broadband data-based modeling*, Nonlinear Dynamics, 2026.DOI: [10.1007/s11071-025-11940-4](https://doi.org/10.1007/s11071-025-11940-4) 
+
+[5] D. Anastasio, S. Marchesiello, *Bridging nonlinear identification and industrial practice: NFR-ID with standard frequency-domain testing*, Nonlinear Dynamics, 2026.DOI: [10.1007/s11071-026-13131-1](https://doi.org/10.1007/s11071-026-13131-1) 
